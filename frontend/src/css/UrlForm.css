@@ -1,0 +1,66 @@
+.url-form {
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.url-input-wrapper {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+}
+
+.url-input-wrapper input {
+  flex: 1;
+  height: 52px;
+  padding: 0 18px;
+  border: 1px solid #d9dee8;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  background: #ffffff;
+  color: #1f2937;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.url-input-wrapper input::placeholder {
+  color: #9ca3af;
+}
+
+.url-input-wrapper input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+.url-input-wrapper button {
+  height: 52px;
+  padding: 0 24px;
+  border: none;
+  border-radius: 10px;
+  background: #4f46e5;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.url-input-wrapper button:hover {
+  background: #4338ca;
+  transform: translateY(-1px);
+}
+
+.url-input-wrapper button:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 600px) {
+  .url-input-wrapper {
+    flex-direction: column;
+  }
+
+  .url-input-wrapper button {
+    width: 100%;
+  }
+}
